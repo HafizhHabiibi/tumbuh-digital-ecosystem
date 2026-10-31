@@ -58,6 +58,7 @@ Folder ini adalah indeks dokumentasi lintas komponen Tumbuh Posyandu, project di
 | [ARCHITECTURE.md](./ARCHITECTURE.md) | Komponen, aliran data, integrasi, worker, dan batas arsitektur |
 | [CONFIGURATION.md](./CONFIGURATION.md) | Environment backend, Web, mobile, dan profil deployment |
 | [DATABASE.md](./DATABASE.md) | Schema, tabel, relasi, seeder, constraint, dan script migrasi terbatas |
+| [ANALISIS_RUMUS_SAW.md](./ANALISIS_RUMUS_SAW.md) | Rumus, contoh perhitungan, alur ranking, validasi, dan batas interpretasi SAW |
 | [TESTING.md](./TESTING.md) | Automated gate, manual smoke, evidence, dan gap pengujian |
 | [USER_GUIDE.md](./USER_GUIDE.md) | Alur kader, puskesmas, orang tua, dan urutan demo |
 | [SECURITY_AND_PRIVACY.md](./SECURITY_AND_PRIVACY.md) | Model akses, data, session, secret, AI, retensi, dan gate perluasan scope |
